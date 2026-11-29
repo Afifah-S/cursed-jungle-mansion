@@ -99,4 +99,5 @@ This project demonstrates the practical application of:
 
 ## Author
 **Afifah Sheik**
+
 Developed as an academic project.
